@@ -13,6 +13,7 @@ int main(){
    printf("DO YOU HAVE ANY ARREARS?(Enter 1 or 0 for YES or NO): \n");
    if (scanf("%d",&noArrears)!= 1 || noArrears < 0 || noArrears > 1){
     printf("PLEASE ENTER 1 OR 0 FOR YES OR NO. \n");
+        return 1;
    }
    if (shares >= 100000 && shares <= 999999){
         rate = 0.05;

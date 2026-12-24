@@ -1,0 +1,37 @@
+#include<stdio.h>
+#include<stdbool.h>
+int main(){
+   int shares,total,dividend;
+   float rate;
+   char currency[3] = "UGX";
+   bool noArrears;
+   const bonus = 20000;
+   printf("ENTER YOUR SHARES: \n");
+   if (scanf("%d\n",&shares)!= 1 || shares < 100000 || shares > 100000000){
+    printf("SHARES SHOUD BE BETWEEN %s 100000 AND %s 100000000.\n",currency,currency);
+   }
+   printf("DO YOU HAVE ANY ARREARS?(Enter 1 or 0 for YES or NO): \n");
+   if (scanf("%d\n",&no-arrears)!= 1 || no-arrears < 0 || no_arrears > 1){
+    printf("PLEASE ENTER 1 OR 0 FOR YES OR NO. \n");
+   }
+    if (noAgrrears == 1){
+       bonus = 0;
+    }
+    else{
+        bonus = 20000;
+    } 
+    dividend = shares * rate;
+    total = dividend + bonus;
+
+
+
+
+         
+
+    
+    
+
+
+   
+    return 0;
+}

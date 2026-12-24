@@ -8,6 +8,7 @@ int main(){
    printf("ENTER YOUR SHARES: \n");
    if (scanf("%d",&shares)!= 1 || shares < 100000 || shares > 100000000){
     printf("SHARES SHOUD BE BETWEEN %s 100000 AND %s 100000000.\n",currency,currency);
+         return 1;
    }
    printf("DO YOU HAVE ANY ARREARS?(Enter 1 or 0 for YES or NO): \n");
    if (scanf("%d",&noArrears)!= 1 || noArrears < 0 || noArrears > 1){

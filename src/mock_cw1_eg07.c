@@ -1,24 +1,43 @@
 #include<stdio.h>
-int main(void)
-{
-	
-	const int BONUS = 20000;
-	const int MIN = 100000;
-	const int MAX = 100000000;
-	const float RATE_A = 0.05;
-	const float RATE_B = 0.08;
-	const float RATE_C = 0.12;
-	
-	int shareholding;
-	int arrears;
-	int didvidend_rates;
-	int bounus;
-	float dividend;
-	float total_payment;
-	
-	
-	printf("Made by LWEBUGA ALOYZIOUS.\n");
-	printf("ALSO MADE BY LWEBUGA!!!.\n");
-	
-	return 0;
+int main(){
+   int shares,total,dividend;
+   float rate;
+   char currency[3] = "UGX";
+   int noArrears;
+   int bonus = 20000;
+   printf("ENTER YOUR SHARES: \n");
+   if (scanf("%d",&shares)!= 1 || shares < 100000 || shares > 100000000){
+    printf("SHARES SHOUD BE BETWEEN %s 100000 AND %s 100000000.\n",currency,currency);
+   }
+   printf("DO YOU HAVE ANY ARREARS?(Enter 1 or 0 for YES or NO): \n");
+   if (scanf("%d",&noArrears)!= 1 || noArrears < 0 || noArrears > 1){
+    printf("PLEASE ENTER 1 OR 0 FOR YES OR NO. \n");
+   }
+   if (shares >= 100000 && shares <= 999999){
+        rate = 0.05;
+   }
+   else if (shares >= 1000000 && shares <= 4999999){
+        rate = 0.08;
+   }
+   else{
+        rate = 0.12;
+   }
+    if (noArrears == 1){
+       bonus = 0;
+    }
+    else{
+        bonus = 20000;
+    } 
+    dividend = shares * rate;
+    total = dividend + bonus;
+    printf("---------SACCO SLIP----------\n");
+    printf("Share holding: %s %d\n",currency,shares);
+    printf("Dividend: %s %d\n",currency,dividend);
+    printf("Bonus: %s %d\n",currency,bonus);
+    printf("Total: %s %d\n",currency,total);
+
+
+   
+    return 0;
 }
+

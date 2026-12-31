@@ -2,7 +2,7 @@ Name:          Namatovu Vanessa
 Reg. number:   VU-BCS-2607-0932-EVE
 Role:          Programmer
 What I produced:
-  - Shareholding check and arrears check ([file name])
+  - Shareholding check and arrears check 
 My main commits (short commit IDs):
   f9c566a  Add files via upload
   5f2e55b  Update README.md
